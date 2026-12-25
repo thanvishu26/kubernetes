@@ -25,16 +25,16 @@ This method allows the application to remain available during the update process
 **Useful commands**
 **Command	Purpose**
 
-kubectl get deployments	List deployments
+- kubectl get deployments	(List deployments)
 
-kubectl get pods	List pods
+- kubectl get pods	(List pods)
 
-kubectl describe deployment nginx	Deployment details
+- kubectl describe deployment nginx	(Deployment details)
 
-kubectl scale deployment nginx --replicas=5	Scale to 5 Pods
+- kubectl scale deployment nginx --replicas=5	(Scale to 5 Pods)
 
-kubectl rollout status deployment nginx	Check deployment status
+- kubectl rollout status deployment nginx	(Check deployment status)
 
-kubectl rollout undo deployment nginx	Rollback deployment
+- kubectl rollout undo deployment nginx	(Rollback deployment)
 
-kubectl delete deployment nginx	Delete deployment
+- kubectl delete deployment nginx	(Delete deployment)
