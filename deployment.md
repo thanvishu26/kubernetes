@@ -15,3 +15,19 @@ Example: When you want to ensure that no old versions of your application run du
 The Rolling Update strategy ensures that updates are applied gradually by launching new pods one by one and deleting older pods one by one, ensuring minimal downtime.
 This method allows the application to remain available during the update process.
 
+**Important responsibilities of Deployment**
+1. **Pod management:** Maintains the required number of Pods.
+2. **Scaling:** Increases or decreases the number of replicas.
+3. **Self-healing:** Recreates Pods if they fail or get deleted.
+4. **Rolling updates:** Updates applications without taking everything down at once.
+5. **Rollback:** Allows you to return to a previous application version.
+   
+**Useful commands**
+**Command	Purpose**
+kubectl get deployments	List deployments
+kubectl get pods	List pods
+kubectl describe deployment nginx	Deployment details
+kubectl scale deployment nginx --replicas=5	Scale to 5 Pods
+kubectl rollout status deployment nginx	Check deployment status
+kubectl rollout undo deployment nginx	Rollback deployment
+kubectl delete deployment nginx	Delete deployment
