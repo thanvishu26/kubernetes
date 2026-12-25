@@ -100,7 +100,7 @@ Kubernetes allows you to scale a deployment by adjusting the number of replicas.
 
 You can scale a deployment with the following command:
 
-           -  **kubectl scale deployment <DEPLOYMENT_NAME> --replicas=<NUM_REPLICAS>**
+           kubectl scale deployment <DEPLOYMENT_NAME> --replicas=<NUM_REPLICAS>
                                     
 
 
