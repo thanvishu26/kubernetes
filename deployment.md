@@ -6,11 +6,11 @@ A Kubernetes Deployment is used to manage application Pods. It maintains the des
 **Deployment Strategies:**
 Deployment strategies determine how updates are applied to your application. Kubernetes supports two main deployment strategies:
 
-Recreate Strategy:
+**Recreate Strategy:**
 This strategy first deletes all the existing pods before launching new ones.
 It causes a brief downtime since no pods are running while the new ones are starting.
 Example: When you want to ensure that no old versions of your application run during the update.
-2. Rolling Update Strategy (default):
+**2. Rolling Update Strategy (default):**
 
 The Rolling Update strategy ensures that updates are applied gradually by launching new pods one by one and deleting older pods one by one, ensuring minimal downtime.
 This method allows the application to remain available during the update process.
