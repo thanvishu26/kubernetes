@@ -54,3 +54,18 @@ Here’s a sample YAML script for a Deployment with a rolling update strategy. I
 
 <img width="437" height="483" alt="image" src="https://github.com/user-attachments/assets/9421f46b-d576-4b0d-b6c1-9d77adc34cb7" />
 
+**In this script:**
+
+The RollingUpdateStrategy ensures that one new pod is created (maxSurge: 1) and one old pod is deleted (maxUnavailable: 1) during the update.
+
+The deployment will run 3 replicas of nginx:1.16.
+
+<img width="1400" height="93" alt="image" src="https://github.com/user-attachments/assets/ffdcc254-e134-44f7-a21d-b43812e96da0" />
+
+                                     Created Rolling Update Strategy Deployment
+
+<img width="1400" height="286" alt="image" src="https://github.com/user-attachments/assets/eb2e2336-fe18-47bc-a58e-7873f69b9f1a" />
+
+                                     Deployment and Pods created using Rolling Update Strategy Deployment
+
+
