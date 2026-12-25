@@ -69,3 +69,41 @@ The deployment will run 3 replicas of nginx:1.16.
                                      Deployment and Pods created using Rolling Update Strategy Deployment
 
 
+**YAML Script for Recreate Strategy**
+
+In scenarios where you need to ensure that all old pods are terminated before new ones start, you can use the Recreate strategy.
+
+<img width="360" height="404" alt="image" src="https://github.com/user-attachments/assets/be2256b0-5938-407e-82e3-7b555e1cdb87" />
+
+In this script:
+
+The Recreate strategy will delete all existing pods before creating new ones, ensuring that no old pods are running during the update.
+
+The deployment still maintains 3 replicas of the nginx:1.16 image, but they will all be terminated and then recreated during the update.
+
+<img width="1366" height="100" alt="image" src="https://github.com/user-attachments/assets/5d9d9503-a1d8-46d4-a176-28be2e78a0d7" />
+
+                                    Created Recreate Strategy Deployment
+
+<img width="1400" height="299" alt="image" src="https://github.com/user-attachments/assets/b10e07a0-4fba-4d41-9846-1b3be3d927c9" />
+
+                                    Deployment and Pods created using Recreate Strategy Deployment
+
+
+**Scaling Deployments**
+
+Kubernetes allows you to scale a deployment by adjusting the number of replicas.
+
+- Scaling Up (Scale Out): Increases the number of running pod replicas to handle more traffic.
+
+- Scaling Down (Scale In): Reduces the number of replicas when fewer resources are needed.
+
+You can scale a deployment with the following command:
+
+           -  **kubectl scale deployment <DEPLOYMENT_NAME> --replicas=<NUM_REPLICAS>**
+                                    
+
+
+
+
+
