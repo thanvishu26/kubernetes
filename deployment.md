@@ -52,46 +52,46 @@ When you create a Deployment, it automatically manages the ReplicaSet or Replica
 
 Here’s a sample YAML script for a Deployment with a rolling update strategy. It ensures that only a specified number of pods are unavailable and a certain number of new pods are started during the update.
 
-**apiVersion: apps/v1
+**apiVersion: apps/v1**
 
-kind: Deployment
+**kind: Deployment**
 
-metadata:
+**metadata:**
 
-  name: my-app-deployment
+  **name: my-app-deployment**
 
-spec:
+**spec:**
 
-  replicas: 3
+  **replicas: 3**
  
-  strategy:
+  **strategy:**
   
-    type: RollingUpdate
+    **type: RollingUpdate**
    
-    rollingUpdate:
+    **rollingUpdate:**
    
-      maxSurge: 1
+     ** maxSurge: 1**
       
-      maxUnavailable: 1
+    **  maxUnavailable: 1**
   
-  selector:
+ ** selector:**
  
-    matchLabels:
+   ** matchLabels:**
    
-      app: my-app
+      **app: my-app**
   
-  template:
+  **template:**
   
-    metadata:
+   ** metadata:**
     
-      labels:
+     ** labels:**
       
-        app: my-app
+      **  app: my-app**
     
-    spec:
+   ** spec:**
     
-      containers:
+     ** containers:**
       
-      - name: my-app-container
+     ** - name: my-app-container**
       
-        image: nginx:1.16**
+       ** image: nginx:1.16****
