@@ -43,4 +43,5 @@ This method allows the application to remain available during the update process
 When you create a Deployment, it automatically manages the ReplicaSet or ReplicationController for you. The primary role of the deployment is to manage the strategy for how updates are performed.
 
 **ReplicaSet:** Ensures that a specific number of replicas (pods) are running at any given time.
+
 **Deployment:** Manages the rolling update or recreate strategy during changes.
