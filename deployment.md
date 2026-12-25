@@ -37,7 +37,13 @@ This method allows the application to remain available during the update process
 
 - kubectl rollout undo deployment nginx	**(Rollback deployment)**
 
+- kubectl rollout history deployment nginx  **(History of deployment)**
+
 - kubectl delete deployment nginx	**(Delete deployment)**
+
+- kubectl set image deployment/nginx-pod nginx=nginx:1.28 **(Update the image again)**
+
+  
 
 **Deployment and ReplicaSet:**
 When you create a Deployment, it automatically manages the ReplicaSet or ReplicationController for you. The primary role of the deployment is to manage the strategy for how updates are performed.
