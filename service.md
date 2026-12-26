@@ -36,6 +36,15 @@ In this example:
 
                                                   List of Services
 
+  **NodePort Service**
+
+  A NodePort service exposes the application to external clients by opening a specific port (from a range of 30000 to 32767) on all nodes in the cluster. This allows external users to access the application from outside the cluster.
+
+ ** NodePort Service YAML Example:**
+
+ <img width="309" height="294" alt="image" src="https://github.com/user-attachments/assets/132e8346-9a4e-464e-886b-f20b4f79236f" />
+
+
   
 
 
