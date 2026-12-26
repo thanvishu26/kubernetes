@@ -43,6 +43,8 @@ This method allows the application to remain available during the update process
 
 - kubectl set image deployment/nginx-pod nginx=nginx:1.28 **(Update the image again)**
 
+- kubectl expose deployment nginx --port=80 --target-port=80 --type=ClusterIP
+
   
 
 **Deployment and ReplicaSet:**
