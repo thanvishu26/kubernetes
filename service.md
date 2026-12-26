@@ -20,5 +20,26 @@ The ClusterIP service is the default service type in Kubernetes. It makes the se
 
 <img width="310" height="297" alt="image" src="https://github.com/user-attachments/assets/a2fbf4f7-0c2b-41fe-8b1b-9140156b7c47" />
 
+In this example:
+
+- The selector ensures that this service routes traffic to pods labeled with app: myapp.
+  
+- Port 80 is exposed by the service, which forwards traffic to port 8080 on the selected pods.
+
+- The ClusterIP type exposes the service internally in the cluster.
+
+   <img width="442" height="35" alt="image" src="https://github.com/user-attachments/assets/cfa576d0-6e0e-43ec-a4e8-ccc1fdc88010" />
+
+                                                 Created Cluster IP Service
+
+  <img width="618" height="64" alt="image" src="https://github.com/user-attachments/assets/6edf8712-667d-4b36-8e2e-1133f1e03754" />
+
+                                                  List of Services
+
+  
+
+
+
+
 
 
