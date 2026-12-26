@@ -109,6 +109,42 @@ kubectl expose rc my-rc --type=NodePort --port=80 --target-port=8080 --node-port
 This will create a service of type NodePort, exposing port 31000 for external access.
 
 
+**Labels and Selectors in Kubernetes**:
+
+**Labels** and **Selectors** are key concepts used in Kubernetes to identify and organize resources, such as Pods and Services. They help Kubernetes manage and route traffic to the right set of Pods.
+
+**What Are Labels?**
+
+A Label is a key-value pair that can be attached to any Kubernetes object (Pod, Service, Deployment, etc.) to organize and identify them. Labels are not unique and can be used to classify objects in a way that makes them easier to manage.
+
+For example, you can label Pods with attributes like environment: production or app: frontend.
+
+Example of a Label:
+
+metadata:
+  labels:
+    app: my-app
+    environment: production
+
+Labels can be used to group Pods logically, even if they’re running on different nodes.
+
+**What Are Selectors?**
+
+A Selector is used to filter and select a group of resources based on labels. Kubernetes uses selectors to identify which Pods a Service should route traffic to. Selectors allow you to define rules like “Select all Pods where the label app=frontend."
+
+Selectors are key when setting up Services or ReplicaSets, as they match the labels on the Pods to the labels specified in the selector.
+
+**Example of a Label Selector in a Service:**
+
+<img width="523" height="277" alt="image" src="https://github.com/user-attachments/assets/c3137b83-ddfb-4a8d-a555-7a4162578167" />
+
+
+In this example, the Service will route traffic to any Pods that have the label app=my-app.
+
+
+
+
+
 
   
 
