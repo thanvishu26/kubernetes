@@ -158,16 +158,17 @@ Here’s a simple diagram showing how** Labels and Selectors** work with Service
        
        |       Service: my-app-service  |  --> Exposes the service to clients
        
-       |  (Selector: app=my-app)        |
+       |      (Selector: app=my-app)    |
        
        +-------------------------------+
        
                      |                    
-    +----------------+------------------+
+     +----------------+------------------+
         |                |                  |
 +-----------+   +-----------+      +-----------+
 
 |  Pod 1    |   |  Pod 2    |      |  Pod 3    |  --> All Pods labeled "app=my-app"
+
 |  app=my-app|   | app=my-app|      | app=my-app|
 +-----------+   +-----------+      +-----------+
     (8080)          (8080)             (8080)
@@ -178,7 +179,7 @@ Here’s a simple diagram showing how** Labels and Selectors** work with Service
     In this diagram:
 
 - The Service (my-app-service) selects Pods with the label app=my-app.
-- 
+  
 - The Service routes traffic to these Pods, and each Pod is running a container that listens on port 8080.
 
 Summary
