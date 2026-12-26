@@ -10,6 +10,23 @@ Kubernetes supports several types of Services, each suited to different use case
 
 **ExternalName**: Maps the Service to an external DNS name, allowing Kubernetes workloads to access external services by name.
 
+<img width="1400" height="88" alt="image" src="https://github.com/user-attachments/assets/508a0d49-bcb7-4dc2-8a2f-5b89aa8a9320" />
+                                            
+                                            Created NodePort Service
+
+ <img width="1400" height="153" alt="image" src="https://github.com/user-attachments/assets/41f53c3e-73c3-4a04-9706-25f83c36ac31" />
+
+                                            List of Services
+
+
+**How NodePort Services Work** :
+
+The NodePort service allows access from external clients by opening the selected port on every worker node in the cluster. Traffic coming from external clients first hits the NodePort, then gets forwarded to the service, which then routes it to the appropriate pods. This setup uses NAT (Network Address Translation) rules to achieve the connection.
+                                           
+
+  
+
+
 
 
 
