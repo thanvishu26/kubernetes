@@ -61,6 +61,16 @@ In this example:
  <img width="309" height="294" alt="image" src="https://github.com/user-attachments/assets/132e8346-9a4e-464e-886b-f20b4f79236f" />
 
 
+**In this example:**
+
+- Port 80 is the port exposed by the service.
+
+- TargetPort 8080 is the port on the pods to which the traffic will be forwarded.
+
+- NodePort 31000 is the external port through which clients can access the service from outside the cluster.
+
+- The service uses type: NodePort to expose the application externally.
+
   
 
 
