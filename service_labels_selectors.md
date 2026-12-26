@@ -162,19 +162,14 @@ Here’s a simple diagram showing how** Labels and Selectors** work with Service
        
        +-------------------------------+
        
-                     |
-                     
+                     |                    
     +----------------+------------------+
-    
-    |                |                  |
+        |                |                  |
 +-----------+   +-----------+      +-----------+
 
 |  Pod 1    |   |  Pod 2    |      |  Pod 3    |  --> All Pods labeled "app=my-app"
-
 |  app=my-app|   | app=my-app|      | app=my-app|
-
 +-----------+   +-----------+      +-----------+
-
     (8080)          (8080)             (8080)
 
 
