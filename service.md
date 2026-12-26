@@ -97,6 +97,14 @@ Key Concepts:
 - The third port is the NodePort, which is exposed to external clients.
 
 
+**Exposing a Service**
+
+To expose a ReplicationController, ReplicaSet, or Deployment as a service, you can use the kubectl expose command. For example:
+
+kubectl expose rc my-rc --type=NodePort --port=80 --target-port=8080 --node-port=31000
+
+This will create a service of type NodePort, exposing port 31000 for external access.
+
 
 
   
