@@ -146,21 +146,36 @@ Here’s a simple diagram showing how** Labels and Selectors** work with Service
 
 
 
-+-----------------------------+
-        |       Kubernetes Cluster    |
         +-----------------------------+
+        
+        |       Kubernetes Cluster    |
+        
+        +-----------------------------+
+        
                      |
+                     
        +-------------------------------+
+       
        |       Service: my-app-service  |  --> Exposes the service to clients
+       
        |  (Selector: app=my-app)        |
+       
        +-------------------------------+
+       
                      |
+                     
     +----------------+------------------+
+    
     |                |                  |
+    
 +-----------+   +-----------+      +-----------+
+
 |  Pod 1    |   |  Pod 2    |      |  Pod 3    |  --> All Pods labeled "app=my-app"
+
 |  app=my-app|   | app=my-app|      | app=my-app|
+
 +-----------+   +-----------+      +-----------+
+
     (8080)          (8080)             (8080)
 
 
